@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hoping You’ll Say Yes🙏🏻</title>
+
+<style>
+body {
+    height: 100vh;
+    margin: 0;
+    background: url("HEARTS.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Courier New", monospace;
+}
+
+.box {
+    text-align: center;
+    padding: 30px;
+    background-color: rgba(255, 251, 252, 0.85);
+    border: 3px solid #A86E72;
+    border-radius: 15px;
+    position: relative;
+}
+
+.box h1 {
+    color: #A86E72;
+    margin-bottom: 20px;
+}
+
+.box img {
+    border: 3px solid #A86E72;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+button {
+    font-size: 20px;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    padding: 10px 20px;
+    background-color: #FEE0E2;
+    color: #A86E72;
+    border: 2px solid #A86E72;
+    border-radius: 15px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>CAN I BE YOUR VALENTINE?</h1>
+    <img src="ROSE.jpg" alt="CAT WITH A ROSE" width="250" height="250">
+    <div class="button-container">
+        <button id="yes">YES</button>
+        <button id="no">NO</button>
+    </div>
+</div>
+
+<script>
+const yesButton = document.getElementById("yes");
+const noButton = document.getElementById("no");
+const box = document.querySelector(".box");
+
+yesButton.addEventListener("click", () => {
+    alert("Thank you, Rosa! See you soon<33");
+});
+
+noButton.addEventListener("mouseover", () => {
+    const boxRect = box.getBoundingClientRect();
+    const x = Math.random() * (boxRect.width - noButton.offsetWidth);
+    const y = Math.random() * (boxRect.height - noButton.offsetHeight - 100) + 100;
+    noButton.style.position = "absolute";
+    noButton.style.left = x + "px";
+    noButton.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
